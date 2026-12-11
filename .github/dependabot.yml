@@ -19,6 +19,9 @@ updates:
       # typescript-eslint only supports TypeScript <6.1; move when its peer range does.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # @stylistic majors rename or deprecate rules we configure; adopt them in a major release.
+      - dependency-name: "@stylistic/eslint-plugin"
+        update-types: ["version-update:semver-major"]
     groups:
       eslint:
         patterns: ["eslint", "@eslint/*", "eslint-*", "@stylistic/*", "typescript-eslint", "globals"]
