@@ -6,6 +6,13 @@ from [Conventional Commits](https://www.conventionalcommits.org/), and the
 project follows [Semantic Versioning](https://semver.org/) as described in the
 [versioning policy](README.md#versioning-policy).
 
+## [0.1.3](https://github.com/agm-stack/eslint-config-next/compare/v0.1.2...v0.1.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** keep @stylistic/eslint-plugin on 5.x ([#21](https://github.com/agm-stack/eslint-config-next/issues/21)) ([921ba6e](https://github.com/agm-stack/eslint-config-next/commit/921ba6ee99a2a505fa0484f883d09d0ff1761992))
+
 ## [0.1.2](https://github.com/agm-stack/eslint-config-next/compare/v0.1.1...v0.1.2) (2026-12-11)
 
 
