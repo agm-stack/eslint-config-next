@@ -6,6 +6,14 @@ from [Conventional Commits](https://www.conventionalcommits.org/), and the
 project follows [Semantic Versioning](https://semver.org/) as described in the
 [versioning policy](README.md#versioning-policy).
 
+## [0.1.2](https://github.com/agm-stack/eslint-config-next/compare/v0.1.1...v0.1.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump typescript-eslint, globals and import resolver ([c99faf3](https://github.com/agm-stack/eslint-config-next/commit/c99faf3bed985000a9fc65bd175f7534ce35829f))
+* **deps:** bump typescript-eslint, globals and import resolver ([#18](https://github.com/agm-stack/eslint-config-next/issues/18)) ([833ad62](https://github.com/agm-stack/eslint-config-next/commit/833ad62d36031713ad964571a7269b5e71ca8a7d))
+
 ## [0.1.1](https://github.com/agm-stack/eslint-config-next/compare/v0.1.0...v0.1.1) (2026-11-18)
 
 
